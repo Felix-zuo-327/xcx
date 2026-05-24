@@ -1,0 +1,36 @@
+{
+  "name": "family-ledger-miniprogram",
+  "version": "0.1.0",
+  "private": true,
+  "description": "家庭记账、买菜、菜单推荐和备忘录小程序",
+  "scripts": {
+    "dev:h5": "taro build --type h5 --watch",
+    "build:h5": "taro build --type h5",
+    "dev:weapp": "taro build --type weapp --watch",
+    "build:weapp": "taro build --type weapp",
+    "typecheck": "tsc --noEmit"
+  },
+  "dependencies": {
+    "@tarojs/components": "4.2.0",
+    "@tarojs/helper": "4.2.0",
+    "@tarojs/plugin-framework-react": "4.2.0",
+    "@tarojs/plugin-platform-h5": "4.2.0",
+    "@tarojs/plugin-platform-weapp": "4.2.0",
+    "@tarojs/react": "4.2.0",
+    "@tarojs/runtime": "4.2.0",
+    "@tarojs/shared": "4.2.0",
+    "@tarojs/taro": "4.2.0",
+    "react": "18.2.0",
+    "react-dom": "18.2.0"
+  },
+  "devDependencies": {
+    "@babel/preset-react": "7.24.1",
+    "@pmmmwh/react-refresh-webpack-plugin": "0.5.11",
+    "@tarojs/cli": "4.2.0",
+    "@tarojs/webpack5-runner": "4.2.0",
+    "@types/react": "18.2.66",
+    "@types/react-dom": "18.2.22",
+    "babel-preset-taro": "4.2.0",
+    "typescript": "5.4.5"
+  }
+}
